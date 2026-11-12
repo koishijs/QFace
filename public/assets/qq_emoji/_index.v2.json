@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-09-28T03:43:28.805Z",
+  "syncedAt": "2026-11-12T01:59:11.360Z",
   "emojis": {
     "0": {
       "emojiId": "0",
@@ -16661,6 +16661,433 @@
         }
       ],
       "assetsPublishedAt": "2026-09-18T07:13:29.000Z"
+    },
+    "508": {
+      "emojiId": "508",
+      "describe": "/马可波罗",
+      "qzoneCode": "10508",
+      "qcid": 0,
+      "emojiType": 1,
+      "aniStickerPackId": 4,
+      "aniStickerId": 110,
+      "downloadInfo": {
+        "baseResDownloadUrl": "https://wa.qq.com/qgif-web-permanent/sysemoji/v1/singleres/508_base_1792047759.zip",
+        "advancedResDownloadUrl": "https://wa.qq.com/qgif-web-permanent/sysemoji/v1/singleres/508_adv_1792047759.zip"
+      },
+      "associateWords": [],
+      "isHide": true,
+      "startTime": "0",
+      "endTime": "0",
+      "animationWidth": 0,
+      "animationHeigh": 0,
+      "needRefreshPanel": false,
+      "assets": [
+        {
+          "type": "png",
+          "name": "508_0.png",
+          "path": "assets/qq_emoji/508/png/508_0.png"
+        },
+        {
+          "type": "png",
+          "name": "508.png",
+          "path": "assets/qq_emoji/508/png/508.png"
+        },
+        {
+          "type": "apng",
+          "name": "508.png",
+          "path": "assets/qq_emoji/508/apng/508.png"
+        },
+        {
+          "type": "lottie",
+          "name": "508.json",
+          "path": "assets/qq_emoji/508/lottie/508.json"
+        }
+      ],
+      "assetsPublishedAt": "2026-10-15T07:02:39.000Z"
+    },
+    "509": {
+      "emojiId": "509",
+      "describe": "/李白",
+      "qzoneCode": "10509",
+      "qcid": 0,
+      "emojiType": 1,
+      "aniStickerPackId": 4,
+      "aniStickerId": 111,
+      "downloadInfo": {
+        "baseResDownloadUrl": "https://wa.qq.com/qgif-web-permanent/sysemoji/v1/singleres/509_base_1792047759.zip",
+        "advancedResDownloadUrl": "https://wa.qq.com/qgif-web-permanent/sysemoji/v1/singleres/509_adv_1792047759.zip"
+      },
+      "associateWords": [],
+      "isHide": true,
+      "startTime": "0",
+      "endTime": "0",
+      "animationWidth": 0,
+      "animationHeigh": 0,
+      "needRefreshPanel": false,
+      "assets": [
+        {
+          "type": "png",
+          "name": "509_0.png",
+          "path": "assets/qq_emoji/509/png/509_0.png"
+        },
+        {
+          "type": "png",
+          "name": "509.png",
+          "path": "assets/qq_emoji/509/png/509.png"
+        },
+        {
+          "type": "apng",
+          "name": "509.png",
+          "path": "assets/qq_emoji/509/apng/509.png"
+        },
+        {
+          "type": "lottie",
+          "name": "509.json",
+          "path": "assets/qq_emoji/509/lottie/509.json"
+        }
+      ],
+      "assetsPublishedAt": "2026-10-15T07:02:39.000Z"
+    },
+    "510": {
+      "emojiId": "510",
+      "describe": "/妲己",
+      "qzoneCode": "10510",
+      "qcid": 0,
+      "emojiType": 1,
+      "aniStickerPackId": 4,
+      "aniStickerId": 112,
+      "downloadInfo": {
+        "baseResDownloadUrl": "https://wa.qq.com/qgif-web-permanent/sysemoji/v1/singleres/510_base_1792047759.zip",
+        "advancedResDownloadUrl": "https://wa.qq.com/qgif-web-permanent/sysemoji/v1/singleres/510_adv_1792047759.zip"
+      },
+      "associateWords": [],
+      "isHide": true,
+      "startTime": "0",
+      "endTime": "0",
+      "animationWidth": 0,
+      "animationHeigh": 0,
+      "needRefreshPanel": false,
+      "assets": [
+        {
+          "type": "png",
+          "name": "510_0.png",
+          "path": "assets/qq_emoji/510/png/510_0.png"
+        },
+        {
+          "type": "png",
+          "name": "510.png",
+          "path": "assets/qq_emoji/510/png/510.png"
+        },
+        {
+          "type": "apng",
+          "name": "510.png",
+          "path": "assets/qq_emoji/510/apng/510.png"
+        },
+        {
+          "type": "lottie",
+          "name": "510.json",
+          "path": "assets/qq_emoji/510/lottie/510.json"
+        }
+      ],
+      "assetsPublishedAt": "2026-10-15T07:02:39.000Z"
+    },
+    "511": {
+      "emojiId": "511",
+      "describe": "/朵莉亚",
+      "qzoneCode": "10511",
+      "qcid": 0,
+      "emojiType": 1,
+      "aniStickerPackId": 4,
+      "aniStickerId": 113,
+      "downloadInfo": {
+        "baseResDownloadUrl": "https://wa.qq.com/qgif-web-permanent/sysemoji/v1/singleres/511_base_1792047759.zip",
+        "advancedResDownloadUrl": "https://wa.qq.com/qgif-web-permanent/sysemoji/v1/singleres/511_adv_1792047759.zip"
+      },
+      "associateWords": [],
+      "isHide": true,
+      "startTime": "0",
+      "endTime": "0",
+      "animationWidth": 0,
+      "animationHeigh": 0,
+      "needRefreshPanel": false,
+      "assets": [
+        {
+          "type": "png",
+          "name": "511_0.png",
+          "path": "assets/qq_emoji/511/png/511_0.png"
+        },
+        {
+          "type": "png",
+          "name": "511.png",
+          "path": "assets/qq_emoji/511/png/511.png"
+        },
+        {
+          "type": "apng",
+          "name": "511.png",
+          "path": "assets/qq_emoji/511/apng/511.png"
+        },
+        {
+          "type": "lottie",
+          "name": "511.json",
+          "path": "assets/qq_emoji/511/lottie/511.json"
+        }
+      ],
+      "assetsPublishedAt": "2026-10-15T07:02:39.000Z"
+    },
+    "512": {
+      "emojiId": "512",
+      "describe": "/王者召唤",
+      "qzoneCode": "10512",
+      "qcid": 0,
+      "emojiType": 3,
+      "aniStickerPackId": 1,
+      "aniStickerId": 114,
+      "downloadInfo": {
+        "baseResDownloadUrl": "https://wa.qq.com/qgif-web-permanent/sysemoji/v1/singleres/512_base_1792047759.zip",
+        "advancedResDownloadUrl": "https://wa.qq.com/qgif-web-permanent/sysemoji/v1/singleres/512_adv_1792047759.zip"
+      },
+      "associateWords": [],
+      "isHide": true,
+      "startTime": "0",
+      "endTime": "0",
+      "animationWidth": 230,
+      "animationHeigh": 109,
+      "needRefreshPanel": true,
+      "assets": [
+        {
+          "type": "png",
+          "name": "512_0.png",
+          "path": "assets/qq_emoji/512/png/512_0.png"
+        },
+        {
+          "type": "png",
+          "name": "512.png",
+          "path": "assets/qq_emoji/512/png/512.png"
+        },
+        {
+          "type": "apng",
+          "name": "512.png",
+          "path": "assets/qq_emoji/512/apng/512.png"
+        },
+        {
+          "type": "lottie",
+          "name": "512.json",
+          "path": "assets/qq_emoji/512/lottie/512.json"
+        }
+      ],
+      "assetsPublishedAt": "2026-10-15T07:02:39.000Z"
+    },
+    "513": {
+      "emojiId": "513",
+      "describe": "/王者开大",
+      "qzoneCode": "10513",
+      "qcid": 0,
+      "emojiType": 3,
+      "aniStickerPackId": 1,
+      "aniStickerId": 115,
+      "downloadInfo": {
+        "baseResDownloadUrl": "https://wa.qq.com/qgif-web-permanent/sysemoji/v1/singleres/513_base_1792047759.zip",
+        "advancedResDownloadUrl": "https://wa.qq.com/qgif-web-permanent/sysemoji/v1/singleres/513_adv_1792047759.zip"
+      },
+      "associateWords": [],
+      "isHide": true,
+      "startTime": "0",
+      "endTime": "0",
+      "animationWidth": 230,
+      "animationHeigh": 109,
+      "needRefreshPanel": true,
+      "assets": [
+        {
+          "type": "png",
+          "name": "513_0.png",
+          "path": "assets/qq_emoji/513/png/513_0.png"
+        },
+        {
+          "type": "png",
+          "name": "513.png",
+          "path": "assets/qq_emoji/513/png/513.png"
+        },
+        {
+          "type": "apng",
+          "name": "513.png",
+          "path": "assets/qq_emoji/513/apng/513.png"
+        },
+        {
+          "type": "lottie",
+          "name": "513.json",
+          "path": "assets/qq_emoji/513/lottie/513.json"
+        }
+      ],
+      "assetsPublishedAt": "2026-10-15T07:02:39.000Z"
+    },
+    "514": {
+      "emojiId": "514",
+      "describe": "/王者连招",
+      "qzoneCode": "10514",
+      "qcid": 0,
+      "emojiType": 3,
+      "aniStickerPackId": 1,
+      "aniStickerId": 116,
+      "downloadInfo": {
+        "baseResDownloadUrl": "https://wa.qq.com/qgif-web-permanent/sysemoji/v1/singleres/514_base_1792047759.zip",
+        "advancedResDownloadUrl": "https://wa.qq.com/qgif-web-permanent/sysemoji/v1/singleres/514_adv_1792047759.zip"
+      },
+      "associateWords": [],
+      "isHide": true,
+      "startTime": "0",
+      "endTime": "0",
+      "animationWidth": 230,
+      "animationHeigh": 109,
+      "needRefreshPanel": true,
+      "assets": [
+        {
+          "type": "png",
+          "name": "514_0.png",
+          "path": "assets/qq_emoji/514/png/514_0.png"
+        },
+        {
+          "type": "png",
+          "name": "514.png",
+          "path": "assets/qq_emoji/514/png/514.png"
+        },
+        {
+          "type": "apng",
+          "name": "514.png",
+          "path": "assets/qq_emoji/514/apng/514.png"
+        },
+        {
+          "type": "lottie",
+          "name": "514_1.json",
+          "path": "assets/qq_emoji/514/lottie/514_1.json"
+        },
+        {
+          "type": "lottie",
+          "name": "514_2.json",
+          "path": "assets/qq_emoji/514/lottie/514_2.json"
+        },
+        {
+          "type": "lottie",
+          "name": "514_3.json",
+          "path": "assets/qq_emoji/514/lottie/514_3.json"
+        },
+        {
+          "type": "lottie",
+          "name": "514_4.json",
+          "path": "assets/qq_emoji/514/lottie/514_4.json"
+        },
+        {
+          "type": "lottie",
+          "name": "514_5.json",
+          "path": "assets/qq_emoji/514/lottie/514_5.json"
+        },
+        {
+          "type": "lottie",
+          "name": "514_6.json",
+          "path": "assets/qq_emoji/514/lottie/514_6.json"
+        },
+        {
+          "type": "lottie",
+          "name": "514.json",
+          "path": "assets/qq_emoji/514/lottie/514.json"
+        },
+        {
+          "type": "lottie",
+          "name": "surprise/100_padLandScape.json",
+          "path": "assets/qq_emoji/514/lottie/surprise/100_padLandScape.json"
+        },
+        {
+          "type": "lottie",
+          "name": "surprise/100.json",
+          "path": "assets/qq_emoji/514/lottie/surprise/100.json"
+        }
+      ],
+      "assetsPublishedAt": "2026-10-15T07:02:39.000Z"
+    },
+    "515": {
+      "emojiId": "515",
+      "describe": "/王者再战",
+      "qzoneCode": "10515",
+      "qcid": 0,
+      "emojiType": 1,
+      "aniStickerPackId": 1,
+      "aniStickerId": 117,
+      "downloadInfo": {
+        "baseResDownloadUrl": "https://wa.qq.com/qgif-web-permanent/sysemoji/v1/singleres/515_base_1792047759.zip",
+        "advancedResDownloadUrl": "https://wa.qq.com/qgif-web-permanent/sysemoji/v1/singleres/515_adv_1792047759.zip"
+      },
+      "associateWords": [],
+      "isHide": true,
+      "startTime": "0",
+      "endTime": "0",
+      "animationWidth": 0,
+      "animationHeigh": 0,
+      "needRefreshPanel": false,
+      "assets": [
+        {
+          "type": "png",
+          "name": "515_0.png",
+          "path": "assets/qq_emoji/515/png/515_0.png"
+        },
+        {
+          "type": "png",
+          "name": "515.png",
+          "path": "assets/qq_emoji/515/png/515.png"
+        },
+        {
+          "type": "apng",
+          "name": "515.png",
+          "path": "assets/qq_emoji/515/apng/515.png"
+        },
+        {
+          "type": "lottie",
+          "name": "515.json",
+          "path": "assets/qq_emoji/515/lottie/515.json"
+        }
+      ],
+      "assetsPublishedAt": "2026-10-15T07:02:39.000Z"
+    },
+    "524": {
+      "emojiId": "524",
+      "describe": "/朵莉亚",
+      "qzoneCode": "10524",
+      "qcid": 0,
+      "emojiType": 1,
+      "aniStickerPackId": 4,
+      "aniStickerId": 126,
+      "downloadInfo": {
+        "baseResDownloadUrl": "https://wa.qq.com/qgif-web-permanent/sysemoji/v1/singleres/524_base_1792151779.zip",
+        "advancedResDownloadUrl": "https://wa.qq.com/qgif-web-permanent/sysemoji/v1/singleres/524_adv_1792151779.zip"
+      },
+      "associateWords": [],
+      "isHide": true,
+      "startTime": "0",
+      "endTime": "0",
+      "animationWidth": 0,
+      "animationHeigh": 0,
+      "needRefreshPanel": false,
+      "assets": [
+        {
+          "type": "png",
+          "name": "524_0.png",
+          "path": "assets/qq_emoji/524/png/524_0.png"
+        },
+        {
+          "type": "png",
+          "name": "524.png",
+          "path": "assets/qq_emoji/524/png/524.png"
+        },
+        {
+          "type": "apng",
+          "name": "524.png",
+          "path": "assets/qq_emoji/524/apng/524.png"
+        },
+        {
+          "type": "lottie",
+          "name": "524.json",
+          "path": "assets/qq_emoji/524/lottie/524.json"
+        }
+      ],
+      "assetsPublishedAt": "2026-10-16T11:56:19.000Z"
     },
     "〽": {
       "emojiId": "〽",
