@@ -1,47 +1,14 @@
 # QQNT 表情库
 
-探索腾讯QQ的完整表情资源，包含高清图片、APNG 和 Lottie 动画文件。
+收集腾讯 QQ 的完整表情资源，包含高清图片、APNG 和 Lottie 动画文件。
 
-## QQNT
+- QQNT 表情：https://koishijs.github.io/QFace/#/qqnt （由仓库维护者手动同步）
+- 微信表情：https://koishijs.github.io/QFace/#/wechat （不经常更新，可能有缺失）
 
-> 由仓库维护者手动同步。
-
-- 在线预览：https://koishi.js.org/QFace/#/qqnt
-- API 接口：https://koishi.js.org/QFace/assets/qq_emoji/_index.json
-- API 接口（v2）：https://koishi.js.org/QFace/assets/qq_emoji/_index.v2.json
-
-`_index.json` 为数组，只包含当前仍在 QQ 中的表情。已弃用，新接入不推荐，仅为下游保留。
-
-`_index.v2.json` 以 `emojiId` 为键，包含已从 QQ 删除的表情与被替换掉的旧版资源。每个条目是 QQ 服务端返回的表情定义原样，再附加本库字段：
-
-```ts
-interface QqEmojiIndexV2 {
-  syncedAt: string
-  emojis: Record<
-    string,
-    QqSysEmojiDefinition & {
-      assets: { type: 'png' | 'apng' | 'lottie' | 'interactive_res'; name: string; path: string }[]
-      assetsPublishedAt?: string // 当前资源的发布时间
-      removed?: true // 服务端已不再返回该表情
-      history?: {
-        publishedAt?: string // 这一版资源的发布时间
-        replacedAt?: string // 发布时间未知时，被下一版替换的时间
-        assets: { type: string; name: string; path: string }[]
-      }[]
-    }
-  >
-}
-```
-
-> [!NOTE]
-> 发布时间取自资源下载地址中的时间戳。`2024-04-11T08:52:41Z` 是 QQNT 资源的统一初始上传时间，带此时间的资源实际发布不晚于这一天。
-
-## 微信
-
-> 不经常更新，可能会有一些表情缺失。
-
-- 在线预览：https://koishi.js.org/QFace/#/wechat
-- API 接口：https://koishi.js.org/QFace/assets/wechat_emoji/_index.json
+> [!IMPORTANT]
+> 这是一个业余的收集项目，网页只用于展示，不提供任何可用性保证，地址随时可能变化或失效。
+>
+> 请不要在你的项目里直接外链本站的图片或索引文件。如果需要这些资源，请从本仓库下载一份，自行托管。
 
 ---
 
